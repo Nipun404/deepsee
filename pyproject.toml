@@ -1,0 +1,16 @@
+[project]
+name = "deepsee"
+version = "0.1.0"
+description = "A recursive dependency visualizer for Debian-based systems"
+authors = [{ name="Nipun Khajuria" }]
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.scripts]
+deepsee = "deepsee.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+license = { text = "MIT" }
+
